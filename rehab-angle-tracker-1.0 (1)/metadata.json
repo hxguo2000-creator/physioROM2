@@ -1,0 +1,7 @@
+{
+  "name": "Rehab Angle Tracker 1.0",
+  "description": "A mobile-first application for physical therapists to track patient Range of Motion (ROM) through photo-based angle measurement and trend analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
